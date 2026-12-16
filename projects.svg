@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="382" viewBox="0 0 1000 382" role="img" aria-labelledby="title desc">
+<title id="title">Selected projects</title><desc id="desc">Git-inspired project timeline: Toxic Comment Detection, Personal Portfolio, Second Brain.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171018"/><stop offset=".62" stop-color="#100e14"/><stop offset="1" stop-color="#211015"/></linearGradient>
+ <linearGradient id="hot"><stop stop-color="#ff8275"/><stop offset="1" stop-color="#ee253e"/></linearGradient>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#ed4651" stroke-opacity=".07" fill="none"/></pattern>
+ <radialGradient id="halo"><stop stop-color="#a92335" stop-opacity=".22"/><stop offset="1" stop-color="#a92335" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+ text {font-family: 'SFMono-Regular',Consolas,'Liberation Mono',monospace;}
+ .pulse {animation:pulse 3.6s ease-in-out infinite}
+ .scan {animation:scan 7s linear infinite}
+ .pixel {animation:pixel 5.5s ease-in-out infinite}
+ .signal {animation:signal 4s linear infinite}
+ @keyframes pulse {0%,100%{opacity:.45} 50%{opacity:1}}
+ @keyframes pixel {0%,12%{opacity:.18} 26%,88%{opacity:1} 100%{opacity:.18}}
+ @keyframes scan {0%{transform:translateY(-4px);opacity:0} 13%{opacity:.7} 88%{opacity:.7} 100%{transform:translateY(265px);opacity:0}}
+ @keyframes signal {0%{stroke-dashoffset:52}100%{stroke-dashoffset:0}}
+ @media (prefers-reduced-motion:reduce) {.pulse,.scan,.pixel,.signal {animation:none!important} .scan{opacity:0}}
+</style>
+<rect x="1" y="1" width="998" height="380" rx="15" fill="url(#bg)" stroke="#73303b" stroke-width="1.5"/>
+<rect x="2" y="2" width="996" height="378" rx="14" fill="url(#grid)"/>
+<text x="27" y="43" font-size="27" fill="#f6edee" font-weight="700" >Selected projects</text><text x="973" y="43" font-size="14" fill="#a8a0ab" font-weight="500" text-anchor="end">PROJECT MAP</text><path d="M48 78V332" stroke="#752c3b" stroke-width="2" fill="none"/><circle cx="48" cy="109" r="10" fill="#24141f" stroke="#ff4a54" stroke-width="2"/><circle cx="48" cy="109" r="4" fill="#ff4149" class="pulse" style="animation-delay:-0.0s"/><path d="M58 109L91 109" stroke="#a73d49" stroke-width="2" fill="none" /><rect x="91" y="78" width="885" height="83" fill="#19131b" rx="7" stroke="#56303a"/><text x="111" y="104" font-size="21" fill="#f6edee" font-weight="700" >Toxic Comment Detection</text><text x="111" y="127" font-size="16" fill="#a8a0ab" font-weight="400" >Machine learning for identifying toxic text.</text><text x="111" y="148" font-size="12" fill="#ffd1cc" font-weight="500" >Python   /   Text classification   /   NLP</text><circle cx="48" cy="207" r="10" fill="#24141f" stroke="#ff4a54" stroke-width="2"/><circle cx="48" cy="207" r="4" fill="#ff4149" class="pulse" style="animation-delay:-0.8s"/><path d="M58 207L91 207" stroke="#a73d49" stroke-width="2" fill="none" /><rect x="91" y="176" width="885" height="83" fill="#19131b" rx="7" stroke="#56303a"/><text x="111" y="202" font-size="21" fill="#f6edee" font-weight="700" >Personal Portfolio</text><text x="111" y="225" font-size="16" fill="#a8a0ab" font-weight="400" >A web portfolio for presenting projects and skills.</text><text x="111" y="246" font-size="12" fill="#ffd1cc" font-weight="500" >HTML   /   CSS   /   JavaScript</text><circle cx="48" cy="305" r="10" fill="#24141f" stroke="#ff4a54" stroke-width="2"/><circle cx="48" cy="305" r="4" fill="#ff4149" class="pulse" style="animation-delay:-1.6s"/><path d="M58 305L91 305" stroke="#a73d49" stroke-width="2" fill="none" /><rect x="91" y="274" width="885" height="83" fill="#19131b" rx="7" stroke="#56303a"/><text x="111" y="300" font-size="21" fill="#f6edee" font-weight="700" >Second Brain</text><text x="111" y="323" font-size="16" fill="#a8a0ab" font-weight="400" >Exploring personal knowledge organization.</text><text x="111" y="344" font-size="12" fill="#ffd1cc" font-weight="500" >Knowledge management</text>
+</svg>
