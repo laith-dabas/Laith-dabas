@@ -1,5 +1,6 @@
 # Laith-aldababsa
-ersonal GitHub profile showcasing my AI, Machine Learning, Robotics, and software development projects.
+
+Personal GitHub profile showcasing my AI, Machine Learning, Robotics, and software development projects.
 
 <div align="center">
   <img src="./identity.svg" width="100%" />
@@ -15,8 +16,10 @@ I am an AI enthusiast exploring machine learning, robotics and software developm
 
 <br/>
 
+<h2 align="center">Technical Toolkit</h2>
+
 <div align="center">
-  <img src="./toolkit.svg" width="100%" />
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,arduino,html,css,js,github&theme=dark" width="450" />
 </div>
 
 <br/>
